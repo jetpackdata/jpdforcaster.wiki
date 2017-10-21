@@ -9,4 +9,4 @@ Ainsi, j’ai eu l’opportunité de collaborer avec la startup JetPack Data afi
 implémenter un module de prédiction de séries temporelles pour les utilisateurs de la
 plateforme.
 
-`https://drive.google.com/file/d/0B6fXjl-48xweQ3RYc3h1OHpKWU0/view?usp=sharing`
+[google] (https://drive.google.com/file/d/0B6fXjl-48xweQ3RYc3h1OHpKWU0/view?usp=sharing "link to the document")
